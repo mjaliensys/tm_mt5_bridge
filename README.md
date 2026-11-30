@@ -18,6 +18,8 @@ Install the new release using **Reuse existing configuration**. Profiles stop an
 
 Fixes are published as new versioned releases. Existing release assets are not silently replaced with different bytes. This repository distributes installers, checksums, release notes and update metadata; development is handled separately. It does not grant public write access: pushes require an authorized owner, collaborator or repository deploy key.
 
+Version 0.12.4 lets Test connection safely revalidate a saved broker-clock-change block when advancing ticks reconfirm the saved offset. Historical coverage and execution evidence are retained. See [release notes](releases/v0.12.4.md).
+
 Version 0.12.3 bounds and paginates UI status, preserves full stored evidence, and makes watcher liveness independent of history size. See [release notes](releases/v0.12.3.md).
 
 Version 0.12.2 fixes concurrent agent launches and watcher adoption during reboot while preserving identity checks and crash recovery. See [release notes](releases/v0.12.2.md).
